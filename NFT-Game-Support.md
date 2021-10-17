@@ -1,2 +1,2 @@
 ### NFT Game Support List
-### Game Template
+### NFT Game Document Template
