@@ -1,1 +1,1 @@
-Welcome to the fishboard wiki!
+Welcome to the Fishboard wiki!
